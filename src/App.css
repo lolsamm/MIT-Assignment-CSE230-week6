@@ -1,0 +1,16 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f7f6; color: #333; transition: 0.3s; }
+.navbar { display: flex; justify-content: space-between; padding: 20px; background: #333; color: white; transition: 0.3s; }
+.nav-links a { color: white; margin-left: 15px; text-decoration: none; font-weight: bold; }
+.theme-btn { background: white; color: #333; border: none; padding: 5px 10px; border-radius: 5px; cursor: pointer; margin-left: 15px; font-weight: bold;}
+.home-page, .page-content { padding: 40px; text-align: center; }
+.controls { margin-bottom: 20px; display: flex; justify-content: center; gap: 10px; }
+select { padding: 10px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; cursor: pointer; }
+.weather-display { background: white; padding: 30px; border-radius: 10px; display: inline-block; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-top: 20px; transition: 0.3s;}
+.temp { font-size: 40px; font-weight: bold; margin: 10px 0; color: #e74c3c; }
+
+/* DARK THEME CSS */
+body.dark { background: #1a1a1a; color: #fff; }
+body.dark .navbar { background: #111; }
+body.dark .weather-display { background: #2a2a2a; color: #fff; box-shadow: 0 4px 10px rgba(255,255,255,0.05); }
+body.dark .weather-display h2 { color: #fff; }
+body.dark select { background: #333; color: white; border-color: #555; }
